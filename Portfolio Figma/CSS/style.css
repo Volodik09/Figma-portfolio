@@ -1,0 +1,355 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "IBM Plex Mono", monospace;
+  font-weight: 400;
+}
+
+.container {
+   max-width: 944px; 
+}
+
+h1 {
+  text-align: left;
+  margin-top: 100px;
+  font-family: "Raleway", sans-serif;
+  font-weight: 700;
+}
+
+h2 {
+  font-family: "Raleway", sans-serif;
+   margin: 14px 0 12px;
+  font-size: 24px;
+  font-weight: 700;
+}
+
+h3 {
+  font-family: "Raleway", sans-serif;
+}
+
+p {
+   font-family: "IBM Plex Mono", monospace;
+   font-weight: 400;
+   font-size: 14px;
+  text-align: left;
+  color: #9C9C9C;
+}
+
+.herous {
+  max-width: 1110px;
+  width: 100%;
+}
+
+.hero nav {
+  gap: 20px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  padding: 15px 95px;
+
+  /* Rectangle 1 */
+
+  background: #1b1b1b;
+  border-radius: 0px 0px 8px 8px;
+  justify-content: space-between;
+}
+.hero a {
+  display: flex;
+  margin-left: 20px;
+  align-items: center;
+  gap: 10px;
+}
+
+.hero nav a {
+  display: flex;
+  border-radius: 30px;
+  padding: 8px;
+  transition: 0.3s;
+  align-items: center;
+  text-decoration: none;
+}
+
+a {
+  color: #9c9c9c;
+}
+
+.hero nav a:hover {
+  transform: translateY(-2px);
+}
+
+.hero {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  background-color: #080808;
+  color: #ffffff;
+
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+.hero .hero2 {
+  display: flex;
+  text-decoration: none;
+  border-radius: 10px;
+  background-color: #3f8e00;
+  color: #fff;
+  padding: 15px 15px;
+  margin: 20px;
+  margin-left: 0;
+  transition: 0.3s;
+  width: 308px;
+  justify-content: center;
+}
+
+.hero2:hover {
+  transform: translateY(-2px);
+}
+.social {
+  width: 166px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.hero-main {
+  margin: 0 0 29px;
+  font-size: 14px;
+  line-height: 24px;
+}
+
+.photo {
+  position: absolute;
+  top: 80px;
+  left: 1100px;
+  top: 125px;
+  width: 300px;
+  height: 300px;
+  overflow: hidden;
+  border-radius: 50%;
+}
+
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.panel {
+  padding-top: 71px;
+  padding-bottom: 46px; 
+ }
+
+.panel-title {
+  margin: 0 0 9px;
+  font-size: 14px;
+  line-height: 1;
+  color: #d9d9d9;
+  text-align: left;
+}
+
+.panel-row {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 30px;
+}
+
+.panel-box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 60px;
+  border: 1px solid;
+  border-radius: 4px;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  color: #535353;
+}
+
+#achievements {
+  padding-bottom: 56px;
+}
+
+.achievementsing {
+  padding: 110px 0;
+}
+
+.achievements-h {
+  margin: 0;
+  font-size: 34px;
+  font-weight: 800;
+  line-height: 1.25;
+  text-align: center;
+}
+
+.achievements-p {
+  margin: 12px auto 0;
+  font-size: 14px;
+  line-height: 24px;
+  text-align: center;
+}
+
+
+.wrapper .cards-achievements:nth-child(odd) .cards {
+  order: 1;
+}
+.wrapper .cards-achievements:nth-child(odd) .achievements-photo {
+  order: 2;
+}
+
+.wrapper .cards-achievements:nth-child(even) .cards {
+  order: 2;
+}
+.wrapper .cards-achievements:nth-child(even) .achievements-photo {
+  order: 1;
+}
+
+
+.cards-achievements {
+  margin-top: 64px;
+  display: flex;
+}
+
+.bage {
+  display: inline-block;
+  padding: 5px 11px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 800;
+  line-height: 1.4;
+}
+
+.orange {
+  background: #fff6e9;
+  color: #FFA217;
+}
+
+.blue {
+  background: #d0e6ff;
+  color: #000AFF;
+}
+
+.green {
+  background: #e0fff8;
+  color: #1c8a70;
+}
+
+.achievements-photo img {
+  margin-right: 40px;
+  width:445px;
+  height: 300px;
+  border-radius: 5px;
+}
+
+.button-achievements {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 26px;
+  padding: 10px 20px;
+  border-radius: 3px;
+  font-size: 14px;
+  color: #fff;
+  transition: 0.2s ease;
+  text-decoration: none;
+}
+
+.button-orange {
+   background: #FFA217;
+   color: #fff; 
+}
+.button-orange:hover {
+   background: #e8910a;
+   color: #fff; 
+}
+.button-blue {
+   background: #000AFF; 
+}
+.button-blue:hover {
+   background: #0000d6;
+   color: #fff; 
+}
+.button-green {
+   background: #1c8a70; 
+}
+.button-green:hover {
+   background: #239a7d;
+   color: #fff; 
+}
+
+.reviewsing {
+ padding: 90px 0; 
+ background-color: #080808;
+ color: #ffffff;
+}
+.reviews-full {
+ margin-top: 52px;
+ row-gap: 100px; 
+}
+.reviews-name {
+   max-width: 360px; 
+}
+
+.reviews-text {
+  margin: 0;
+  font-size: 14px;
+  line-height: 24px;
+  color: #9C9C9C;
+}
+
+.client {
+  margin: 22px 0 0;
+  font-family: "IBM Plex Mono", monospace;
+  font-size: 18px;
+  font-weight: 400;
+  text-align: center;
+  color: #fff;
+}
+
+.project {
+   padding: 100px 0 70px; 
+}
+
+.carusel {
+   margin-top: 36px; 
+}
+
+.carusel-card img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.carusel-card h3 {
+   margin: 20px 0 10px;
+   font-size: 24px;
+   font-weight: 700;
+ }
+
+.carusel-card p {
+  max-width: 430px;
+  margin: 0 0 18px;
+  font-size: 14px;
+  line-height: 24px;
+  color: #9c9c9c;
+}
+
+.details {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  background: #3f8e00;
+  border-radius: 4px;
+  box-shadow: 0 0 26px rgba(98, 186, 27, 0.4);
+  font-size: 14px;
+  color: #fff;
+  transition: background-color 0.2s ease;
+}
+
+.details:hover {
+   background: #4aa300; color: #fff; 
+}
